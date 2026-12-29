@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Frosted inner squircle card -->
+    <path
+        android:pathData="M34,26h40c4.42,0 8,3.58 8,8v40c0,4.42 -3.58,8 -8,8h-40c-4.42,0 -8,-3.58 -8,-8v-40c0,-4.42 3.58,-8 8,-8z"
+        android:fillColor="#30FFFFFF"
+        android:strokeColor="#AAFFFFFF"
+        android:strokeWidth="1.6" />
+    <!-- 2x2 iOS tile motif + clean E/N glow -->
+    <path
+        android:pathData="M38,38h13c2.2,0 4,1.8 4,4v13c0,2.2 -1.8,4 -4,4h-13c-2.2,0 -4,-1.8 -4,-4v-13c0,-2.2 1.8,-4 4,-4z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M59,38h13c2.2,0 4,1.8 4,4v13c0,2.2 -1.8,4 -4,4h-13c-2.2,0 -4,-1.8 -4,-4v-13c0,-2.2 1.8,-4 4,-4z"
+        android:fillColor="#FF5AC8FA" />
+    <path
+        android:pathData="M38,61h13c2.2,0 4,1.8 4,4v9c0,2.2 -1.8,4 -4,4h-13c-2.2,0 -4,-1.8 -4,-4v-9c0,-2.2 1.8,-4 4,-4z"
+        android:fillColor="#FF34C759" />
+    <path
+        android:pathData="M59,61h13c2.2,0 4,1.8 4,4v9c0,2.2 -1.8,4 -4,4h-13c-2.2,0 -4,-1.8 -4,-4v-9c0,-2.2 1.8,-4 4,-4z"
+        android:fillColor="#FFFF9F0A" />
+</vector>

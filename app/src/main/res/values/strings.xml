@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">El Non Launcher</string>
+    <string name="notification_service_label">El Non Notification Badges</string>
+</resources>
